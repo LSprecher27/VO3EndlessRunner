@@ -36,8 +36,8 @@ First create a folder called `addons` in your project's directory.
 yourProject
 |_ addons
   |_ GodotTogether
-    |_ src
-    |_ plugin.cfg
+	|_ src
+	|_ plugin.cfg
 ```
 
 ### Enabling 
