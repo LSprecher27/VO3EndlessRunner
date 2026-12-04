@@ -14,6 +14,11 @@ config/name="VO3 Endless Runner"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
+[autoload]
+
+GameManager="*uid://5wu1tk8a7ojs"
+SaveManager="*uid://8ewrvyakyf8w"
+
 [display]
 
 window/stretch/mode="canvas_items"
