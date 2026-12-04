@@ -1,3 +1,10 @@
 [gd_scene format=3 uid="uid://bn4rgwoyf3c8r"]
 
-[node name="Node3D" type="Node3D" unique_id=1773180420]
+[ext_resource type="Script" uid="uid://dpd1025l3ta5h" path="res://scenes/game.gd" id="1_uwrxv"]
+
+[node name="Game" type="Node" unique_id=1103190490]
+script = ExtResource("1_uwrxv")
+
+[node name="WorldContainer" type="Node3D" parent="." unique_id=1824214138]
+
+[node name="UIContainer" type="CanvasLayer" parent="." unique_id=281123140]
