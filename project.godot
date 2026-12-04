@@ -21,7 +21,7 @@ window/stretch/aspect="expand"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/GodotTogether-main/plugin.cfg")
+enabled=PackedStringArray("res://addons/GodotTogether-main/plugin.cfg", "res://addons/GodotTogether/plugin.cfg")
 
 [physics]
 
